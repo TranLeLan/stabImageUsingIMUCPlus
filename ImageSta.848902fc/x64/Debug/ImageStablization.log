@@ -1,0 +1,19 @@
+﻿  Main.cpp
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(16,13): warning C4305: 'initializing': truncation from 'double' to 'float'
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,25): warning C4244: 'argument': conversion from 'float' to '_Tp', possible loss of data
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,25): warning C4244:         with
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,25): warning C4244:         [
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,25): warning C4244:             _Tp=int
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,25): warning C4244:         ]
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,18): warning C4244: 'argument': conversion from 'float' to '_Tp', possible loss of data
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,18): warning C4244:         with
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,18): warning C4244:         [
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,18): warning C4244:             _Tp=int
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(40,18): warning C4244:         ]
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(44,22): warning C4566: character represented by universal-character-name '\u1EC3' cannot be represented in the current code page (1252)
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(44,22): warning C4566: character represented by universal-character-name '\u1EA1' cannot be represented in the current code page (1252)
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(44,22): warning C4566: character represented by universal-character-name '\u0111' cannot be represented in the current code page (1252)
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(44,22): warning C4566: character represented by universal-character-name '\u1EA7' cannot be represented in the current code page (1252)
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(53,22): warning C4566: character represented by universal-character-name '\u1EC3' cannot be represented in the current code page (1252)
+E:\ProjectCPlusImageStablization\ImageStablization\Main.cpp(53,22): warning C4566: character represented by universal-character-name '\u1EDF' cannot be represented in the current code page (1252)
+  ImageStablization.vcxproj -> E:\ProjectCPlusImageStablization\ImageStablization\x64\Debug\ImageStablization.exe
